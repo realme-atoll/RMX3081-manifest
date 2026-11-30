@@ -3,7 +3,7 @@
   <remote name="github-remote" fetch="https://github.com" />
 
   <!-- Realme device (atoll) trees -->
-  <project path="device/realme/RMX3081" name="realme-atoll/android_device_realme_RMX3081" remote="github-remote" revision="android/17" />
+  <project path="device/realme/RMX3081" name="realme-atoll/android_device_realme_RMX3081" remote="github-remote" revision="aospa/calcite" />
   <project path="device/realme/sm7125-common" name="realme-atoll/android_device_realme_sm7125-common" remote="github-remote" revision="android/17" />
 
   <!-- Vendor blobs -->
@@ -15,4 +15,11 @@
 
   <!-- Audio deps -->
   <project path="hardware/dolby" name="realme-atoll/hardware_dolby" remote="github-remote" revision="cnb-aospa" />
+
+  <!-- Lineage SELinux helpers required by the shared device tree -->
+  <project path="device/lineage/sepolicy" name="LineageOS/android_device_lineage_sepolicy" remote="github-remote" revision="lineage-24.0" />
+  <!-- Remove any upstream QCOM display project before adding the AOSPA replacement -->
+  <remove-project path="hardware/qcom/display" optional="true" />
+  <!-- QCOM display source required by the Adreno vendor modules -->
+  <project path="hardware/qcom/display" name="AOSPA/android_hardware_qcom_display" remote="aospa" revision="uvite-89xx" />
 </manifest>
