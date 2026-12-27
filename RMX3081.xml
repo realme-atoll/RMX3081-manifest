@@ -3,16 +3,20 @@
   <remote name="github-remote" fetch="https://github.com" />
 
   <!-- Realme device (atoll) trees -->
-  <project path="device/realme/RMX3081" name="realme-atoll/android_device_realme_RMX3081" remote="github-remote" revision="android/16" />
-  <project path="device/realme/sm7125-common" name="realme-atoll/android_device_realme_sm7125-common" remote="github-remote" revision="android/16" />
+  <project path="device/realme/RMX3081" name="realme-atoll/android_device_realme_RMX3081" remote="github-remote" revision="hybris/18.1" />
+  <project path="device/realme/sm7125-common" name="realme-atoll/android_device_realme_sm7125-common" remote="github-remote" revision="hybris/18.1" />
 
   <!-- Vendor blobs -->
-  <project path="vendor/realme/RMX3081" name="realme-atoll/android_vendor_realme_RMX3081" remote="github-remote" revision="android/16" />
-  <project path="vendor/realme/sm7125-common" name="realme-atoll/android_vendor_realme_sm7125-common" remote="github-remote" revision="android/16" />
+  <project path="vendor/realme/RMX3081" name="realme-atoll/android_vendor_realme_RMX3081" remote="github-remote" revision="hybris/18.1" />
+  <project path="vendor/realme/sm7125-common" name="realme-atoll/android_vendor_realme_sm7125-common" remote="github-remote" revision="hybris/18.1" />
 
   <!-- Kernel -->
-  <project path="kernel/realme/sm7125" name="realme-atoll/android_kernel_realme_sm7125" remote="github-remote" revision="android/16" />
+  <project path="kernel/realme/sm7125" name="realme-atoll/android_kernel_realme_sm7125" remote="github-remote" revision="hybris/18.1" />
 
-  <!-- Audio deps -->
-  <project path="hardware/dolby" name="realme-atoll/hardware_dolby" remote="github-remote" revision="bka-aospa" />
+  <!-- Sailfish OS adaptation -->
+  <project path="droid-config-realme-sm7125-common" name="realme-atoll/droid-config-realme-sm7125-common" remote="github-remote" revision="main" />
+  <project path="external/libhybris" name="mer-hybris/libhybris" remote="github-remote" revision="master" sync-s="true" />
+
+  <!-- Upstream main renamed Android.mk to os_pickup.mk; unused on Sailfish OS -->
+  <remove-project name="LineageOS/android_external_chromium-webview_patches" />
 </manifest>
